@@ -1,0 +1,12 @@
+[project]
+name = "word-extraction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=6.30.1",
+    "pandas>=2.3.1",
+    "polars>=1.32.3",
+    "python-docx>=1.2.0",
+]
